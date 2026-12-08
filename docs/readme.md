@@ -1612,7 +1612,7 @@ Various aspects of the female Petit Jean legend—her sacrifice as a white Europ
   <img src="https://www.arcgis.com/sharing/rest/content/items/ab8d60a903104d4ba8e2f21e60602b5d/resources/fsRLjUeJE9pBjOspct8ge.png" alt="" loading="lazy" decoding="async">
 </figure>
 
-This was also a period in which many regions across the United States were reviving stories of their French heritage—though often in ways that sanitized and romanticized the past. These commemorations were frequently tied to Franco-American solidarity during the two World Wars. Figures like Joan of Arc gained renewed popularity in the U.S. (Blaetz 2001).
+This was also a period in which many regions across the United States were reviving stories of their French heritage—though often in ways that sanitized and romanticized the past. These commemorations were frequently tied to Franco-American solidarity during the two World Wars. Figures like Joan of Arc gained renewed popularity in the U.S. (Blaetz 2001; Simon 2026).
 
 Yet this wave of revisionist memory work tended to flatten the diverse contributions of French-speaking people to the development of the American Midwest. The result was a history of the “French” in the West that tended to erase or sanitize the past, replacing, as Anne Hyde puts it, what was a “biracial and bicultural” space—that is to say, one composed of mixed-ancestry Indigenous–European families—with a narrative dominated by Anglo-American pioneers (Hyde 2011). These narratives also gradually obscured the roles of French-Canadian fur trappers, French adventurers, and mixed French–Indigenous families in the making of the West. This “phantom America” (to borrow a phrase coined by French historian Gilles Havard) was nearly entirely forgotten amid the popularization of “Western” books and films, which left little room for nuanced understandings of the francophone presence in the American West and shaped historical consciousness in Europe as much as in the United States (Havard 2019).
 
@@ -2150,6 +2150,8 @@ Most references to French-speaking Black Arkansans appear not in church records 
 <p class="bib-entry">Schroeder, Walter. “Ozark Highlands.” In <em>The American Midwest : An Interpretive Encyclopedia</em>, edited by Richard Sisson, Christian Zacher, and Andrew Cayton. Indiana University Press, 2007.</p>
 
 <p class="bib-entry">———. <em>Opening the Ozarks: A Historical Geography of Missouri’s Ste. Genevieve District, 1760-1830</em>. First edition. University of Missouri, 2016.</p>
+
+<p class="bib-entry">Simon, Terri. “Joan of Arc: Maid of (New) Orleans.” <em>First Draft</em>. The Historic New Orleans Collection, January 6, 2026. <a href="https://hnoc.org/publishing/first-draft/joan-of-arc-maid-of-new-orleans">https://hnoc.org/publishing/first-draft/joan-of-arc-maid-of-new-orleans</a>.</p>
 
 <p class="bib-entry">Terrien, Yevan. “Baptiste and Marianne’s Balbásha’: Enslavement, Freedom, and Belonging in Early New Orleans, 1733–1748.” <em>Journal of American History</em> 110, no. 2 (September 1, 2023): 230–257.</p>
 
