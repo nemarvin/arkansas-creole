@@ -1110,7 +1110,7 @@ html[data-reader-theme="dark"] .reader-toc-toggle {
 <figure>
   <img
     src="images/nebo_1.png"
-    alt="View south from Mount Nebo toward the Petit Jean River valley in Arkansas"
+    alt="From the edge of a rocky cliff atop Mount Nebo, the view extends south across the broad Petit Jean River valley toward the low peaks of the Ouachita Mountains on the horizon. Rays of sunlight break through dark clouds, illuminating a patchwork of fallow fields separated by rows of trees. In the immediate foreground, a lone pine and a few bushes cling to the moss-covered rock amid brown winter grass. Despite the dramatic sky, the landscape conveys a sense of stillness."
     loading="lazy"
     decoding="async"
   >
@@ -1136,7 +1136,7 @@ So why do we know so little about these Creoles of Arkansas and the world they m
 
 
 <figure>
-  <img src="images/emeraldpark_3.png" alt="View of the Arkansas River from Big Rock toward Pinnacle Mountain" loading="lazy" decoding="async">
+  <img src="images/emeraldpark_3.png" alt="From a cliff at Emerald Park, the view looks west over a broad bend in the Arkansas River toward the distant profile of Pinnacle Mountain and the surrounding hills. Pine needles frame the foreground, glowing in the low sun. The sun itself is partly hidden behind a tree, bathing the scene in warm golden light, while its reflection turns the river a pale blue. Even at a distance, Pinnacle Mountain’s distinctive cone-shaped silhouette stands out on the horizon." loading="lazy" decoding="async">
   <figcaption>View of the Arkansas River, looking from Big Rock toward Pinnacle Mountain (once called <em>la mamelle</em> in French)—two landmarks of river navigation well known to Arkansas Creoles; Big Rock, the first major outcrop on the river, lies 121 miles above its confluence with the Mississippi, and in 1722 French explorer Jean-Baptiste Bénard de La Harpe ascended the bluff, naming it <em>le rocher français</em> ("French Rock") in honor of the king of France (Buck 2024); to the Quapaw (Ogahpah), the river was <em>ni zhi-te</em> ("red river").</figcaption>
 </figure>
 
