@@ -2057,7 +2057,7 @@ Most references to French-speaking Black Arkansans appear not in church records 
 
 <p class="bib-entry">Ellis, Elizabeth N. <em>The Great Power of Small Nations</em>. Philadelphia: University of Pennsylvania Press, 2023.</p>
 
-<p class="bib-entry">Ellis, Elizabeth. “Foreclosing Freedom: The Limitations of Spanish Law for Enslaved Indigenous Families in Colonial Louisiana.” <em>Journal of Southern History</em> 92, no. 4 (November 2026): 637–78. doi:<a href="https://doi.org/10.1353/soh.2026.a1004465">10.1353/soh.2026.a1004465</a>.</p>
+<p class="bib-entry">———. “Foreclosing Freedom: The Limitations of Spanish Law for Enslaved Indigenous Families in Colonial Louisiana.” <em>Journal of Southern History</em> 92, no. 4 (November 2026): 637–78. doi:<a href="https://doi.org/10.1353/soh.2026.a1004465">10.1353/soh.2026.a1004465</a>.</p>
 
 <p class="bib-entry">Evans, Tessa. "Adding Relief to Maps: French and Indigenous Cartography at the Arkansas Post." <em>H-France Salon, </em>Volume 16 (2024): 1.</p>
 
